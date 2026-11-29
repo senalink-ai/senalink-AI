@@ -494,7 +494,10 @@
     </footer>
 
     <!--Asistente virtual-->
-    <button class="bot-btn" id="bot-btn">
+    <button class="bot-btn" id="bot-btn"
+        aria-label="Abrir asistente virtual"
+        aria-controls="bot-box"
+        aria-expanded="false">
         <img src="assets/images/robot.png" alt="Asistente virtual">
     </button>
 
@@ -504,7 +507,8 @@
                 <strong>Asistente virtual</strong>
                 <span>Preguntas frecuentes</span>
             </div>
-            <button class="bot-close" id="bot-close">X</button>
+            <button class="bot-close" id="bot-close"
+        aria-label="Cerrar asistente virtual">X</button>
         </div>
 
         <div class="bot-body">
