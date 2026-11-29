@@ -14,6 +14,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="assets/styles/styles.css">
+    <link rel="stylesheet" href="assets/styles/asistente.css">
 </head>
 
 <body>
@@ -492,7 +493,58 @@
 
     </footer>
 
+    <!--Asistente virtual-->
+    <button class="bot-btn" id="bot-btn">
+        <img src="assets/images/robot.png" alt="Asistente virtual">
+    </button>
+
+    <section class="bot-box" id="bot-box">
+        <div class="bot-header">
+            <div>
+                <strong>Asistente virtual</strong>
+                <span>Preguntas frecuentes</span>
+            </div>
+            <button class="bot-close" id="bot-close">X</button>
+        </div>
+
+        <div class="bot-body">
+            <p class="bot-saludo">¡Hola! Soy el asistente virtual. Elige una pregunta frecuente:</p>
+
+            <div class="bot-item">
+                <button class="bot-pregunta" id="pregunta1">¿Qué es SeñaLink AI?</button>
+                <p class="bot-respuesta" id="respuesta1">SeñaLink AI convierte señas en texto y voz, y voz en texto, para que personas sordas y oyentes se comuniquen en tiempo real.</p>
+            </div>
+
+            <div class="bot-item">
+                <button class="bot-pregunta" id="pregunta2">¿Cómo empiezo?</button>
+                <p class="bot-respuesta" id="respuesta2">Son tres pasos: abre la aplicación, elige cómo comunicarte (señas, texto o voz) y conversa sin barreras.</p>
+            </div>
+
+            <div class="bot-item">
+                <button class="bot-pregunta" id="pregunta3">¿Qué puedo hacer en la app?</button>
+                <p class="bot-respuesta" id="respuesta3">Puedes reconocer señas, convertir texto a voz, convertir voz en texto y calificar la traducción.</p>
+            </div>
+
+            <div class="bot-item">
+                <button class="bot-pregunta" id="pregunta4">¿Necesita cámara y micrófono?</button>
+                <p class="bot-respuesta" id="respuesta4">Sí. La app te pide permiso de cámara y micrófono uno por uno, solo cuando los necesitas.</p>
+            </div>
+
+            <div class="bot-item">
+                <button class="bot-pregunta" id="pregunta5">¿Es gratis?</button>
+                <p class="bot-respuesta" id="respuesta5">Sí, puedes crear tu cuenta gratis y empezar en pocos minutos.</p>
+            </div>
+
+            <div class="bot-item">
+                <button class="bot-pregunta" id="pregunta6">¿Dónde la descargo?</button>
+                <p class="bot-respuesta" id="respuesta6">Puedes descargarla desde Google Play o App Store, en la sección Lleva SeñaLink AI en tu celular.</p>
+            </div>
+
+        </div>
+    </section>
+
     <script src="assets/scripts/main.js"></script>
+    <script src="assets/scripts/asistente.js"></script>
 
 </body>
 </html>
